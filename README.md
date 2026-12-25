@@ -1,36 +1,126 @@
-![MasterHead](https://thumbs.dreamstime.com/b/banner-software-development-programming-web-site-app-laptop-code-ui-ux-interface-concept-coding-testing-usability-design-220115862.jpg)
 
+<!-- Profile README for github.com/mahrosesiddiqui -->
 
 <h1 align="center">Hi 👋, I'm Mahrose Siddiqui</h1>
-<h3 align="center">A passionate DATA SCIENTIST from Pakistan.</h3>
 
+<h3 align="center">
+Computer Engineer | MSc Big Data Technologies (Distinction) |
+Exploring Data, AI & Cloud Technologies
+</h3>
 
-<img align="right" alt="Coding" width="400" src= "https://pro2-bar-s3-cdn-cf5.myportfolio.com/17a47d9e8f4727ce5f3e48805b2d8eb2/67cb1a46-1d0c-45fe-ab3f-520e4802b1b8_rwc_0x7x800x626x800.gif?h=3ef38d2bcece76203455258e0d585fe9">
-
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mahrosesiddiqui&label=Profile%20views&color=0e75b6&style=flat" alt="mahrosesiddiqui" /> </p>
-
-<p align="left"> <a href="https://twitter.com/mahrosesiddiqui" target="blank"><img src="https://img.shields.io/twitter/follow/mahrosesiddiqui?logo=twitter&style=for-the-badge" alt="mahrosesiddiqui" /></a> </p>
-
-- 🔭 I’m currently working on **something cool**
-
-- 🌱 I’m currently learning **data science with python.**
-
-- 💬 Ask me about **HTML,CSS,JavaScript,Java**
-
-- 📫 How to reach me **https://www.linkedin.com/in/mahrose-s-b5721021b/**
-
-- ⚡ Fun fact **I can understand Turkish but I can't write.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/mahrosesiddiqui" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="mahrosesiddiqui" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/mahrose siddiqui" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mahrose siddiqui" height="30" width="40" /></a>
-<a href="https://fb.com/mahrose siddiqui" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="mahrose siddiqui" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Exploring+the+World+of+Data;Building+with+Java+%26+Python;Learning+Generative+AI;Turning+Ideas+into+Technology" alt="Typing SVG" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+---
+
+## 👩‍💻 About Me
+
+I'm a Computer Engineer with an MSc in Big Data Technologies from the University of East London, where I graduated with Distinction.
+
+My academic journey and growing interest in technology have led me towards data engineering, artificial intelligence, cloud computing and software development.
+
+I'm particularly interested in understanding how data and AI can be used to build practical, intelligent and scalable applications.
+
+- 🎓 MSc Big Data Technologies — University of East London (Distinction)
+- 🎓 BSc Computer Engineering — Sir Syed University of Engineering & Technology
+- 💻 Interested in Data Engineering, Data Analytics and AI Development
+- ☕ Exploring Java development and Spring AI
+- 🐍 Developing my Python and machine learning skills
+- 🤖 Exploring Generative AI, RAG and AI-powered applications
+- ☁️ Interested in Big Data Systems and Cloud Technologies
+- 📍 Based in London, United Kingdom
+
+---
+
+## 🎯 Current Learning & Interests
+
+- Generative AI and Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- AI-powered applications using Java and Python
+- Spring AI and AI application development
+- Data Engineering and Big Data Technologies
+- Machine Learning and Data Analytics
+- Cloud Computing and Distributed Systems
+
+---
+
+## 🛠️ Languages & Technologies
+
+<p align="left">
+  <a href="https://www.java.com/">
+    <img src="https://skillicons.dev/icons?i=java" width="45" alt="Java"/>
+  </a>
+  <a href="https://www.python.org/">
+    <img src="https://skillicons.dev/icons?i=python" width="45" alt="Python"/>
+  </a>
+  <a href="https://www.mysql.com/">
+    <img src="https://skillicons.dev/icons?i=mysql" width="45" alt="MySQL"/>
+  </a>
+  <a href="https://git-scm.com/">
+    <img src="https://skillicons.dev/icons?i=git" width="45" alt="Git"/>
+  </a>
+  <a href="https://github.com/">
+    <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub"/>
+  </a>
+  <a href="https://code.visualstudio.com/">
+    <img src="https://skillicons.dev/icons?i=vscode" width="45" alt="VS Code"/>
+  </a>
+  <a href="https://www.w3.org/html/">
+    <img src="https://skillicons.dev/icons?i=html" width="45" alt="HTML"/>
+  </a>
+  <a href="https://www.w3.org/Style/CSS/">
+    <img src="https://skillicons.dev/icons?i=css" width="45" alt="CSS"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+    <img src="https://skillicons.dev/icons?i=javascript" width="45" alt="JavaScript"/>
+  </a>
+  <a href="https://www.php.net/">
+    <img src="https://skillicons.dev/icons?i=php" width="45" alt="PHP"/>
+  </a>
+</p>
+
+**Areas of interest:** Big Data | Machine Learning | Cloud Computing | Generative AI | RAG | Data Analytics
+
+---
+
+## 🚀 Projects & Learning Journey
+
+I'm using GitHub to document my learning journey, experiment with technologies and build practical projects.
+
+My focus is on developing projects around:
+
+- Data Analytics and Visualisation
+- Python and Machine Learning
+- Java-based Application Development
+- Generative AI and RAG Applications
+- Cloud and Big Data Solutions
+
+Check out my repositories to follow my progress.
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/mahrose-s-b5721021b/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/mahrosesiddiqui">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
+
+📫 Feel free to connect with me to discuss technology, data, AI and opportunities to collaborate.
+
+---
 
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mahrosesiddiqui&" alt="mahrosesiddiqui" /></p>
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=mahrosesiddiqui&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
+</p>
